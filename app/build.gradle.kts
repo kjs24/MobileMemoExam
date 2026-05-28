@@ -6,7 +6,6 @@ plugins {
 android {
     namespace = "com.example.mobilememo"
     compileSdk = 36
-    compileSdkExtension = 20
 
     defaultConfig {
         applicationId = "com.example.mobilememo"
